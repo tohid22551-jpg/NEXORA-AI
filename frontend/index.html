@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d1b" />
+  <title>NEXORA AI</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">N</span><span>NEXORA <b>AI</b></span></a>
+      <span class="status"><i></i> AI WORKSPACE</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">YOUR PERSONAL AI AGENT</div>
+      <h1>Think bigger.<br><span>Do more.</span></h1>
+      <p>তোমার AI সহকারী — প্রশ্ন করো, আইডিয়া তৈরি করো, কাজের পরিকল্পনা করো।</p>
+    </section>
+
+    <section class="panel auth-panel">
+      <div class="panel-heading"><div><h2>অ্যাকাউন্ট</h2><p id="auth-state">লগইন অথবা নতুন অ্যাকাউন্ট তৈরি করো</p></div></div>
+      <div class="auth-grid">
+        <input id="email" type="email" placeholder="Email address" autocomplete="email" />
+        <input id="password" type="password" placeholder="Password (কমপক্ষে ৬ অক্ষর)" autocomplete="current-password" />
+      </div>
+      <div class="actions">
+        <button id="signup" class="secondary">Sign up</button>
+        <button id="login" class="primary">Log in</button>
+        <button id="logout" class="secondary" hidden>Log out</button>
+      </div>
+      <p class="hint">Supabase সেটআপ না করা পর্যন্ত লগইন সুবিধা চালু হবে না; AI চ্যাট আলাদাভাবে পরীক্ষা করা যাবে।</p>
+    </section>
+
+    <section class="panel chat-panel">
+      <div class="panel-heading">
+        <div><h2>AI Chat</h2><p>Powered by Gemini</p></div>
+        <span class="model-tag">GEMINI</span>
+      </div>
+      <div id="messages" class="messages">
+        <div class="message assistant">হ্যালো! আমি NEXORA AI। কীভাবে সাহায্য করতে পারি?</div>
+      </div>
+      <form id="chat-form" class="composer">
+        <textarea id="prompt" rows="1" placeholder="এখানে লিখো..." required></textarea>
+        <button id="send" class="primary send" type="submit">পাঠাও ↗</button>
+      </form>
+      <p id="chat-status" class="hint" aria-live="polite">Backend URL সেট করে Gemini API যুক্ত করো।</p>
+    </section>
+
+    <footer> NEXORA AI <span>•</span> Built for curious minds</footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
